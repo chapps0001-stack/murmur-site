@@ -3,129 +3,62 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Privacy policy · Murmur</title>
-  <meta name="description" content="What Murmur collects, where it goes, and your rights.">
+  <title>Privacy policy · MurmurOne</title>
+  <meta name="description" content="What MurmurOne collects, why, where it goes, and your rights.">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="/style.css">
+  <script type="module" crossorigin src="/assets/config-BN3vpikb.js"></script>
+  <script type="module" crossorigin src="/assets/landing-BeM67hbF.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/config-BEinlht3.css">
 </head>
-<!-- Written from what the Murmur app and its Supabase/Stripe setup actually do (December 2026).
-     Have it reviewed before taking real payments; update it whenever the app starts collecting something new. -->
 <body>
-  <header>
-    <div class="wrap">
-      <a class="brand" href="/" aria-label="Murmur home">
-        <svg width="27" height="24" viewBox="0 0 27 24" aria-hidden="true" fill="#fff">
-          <rect x="0" y="8" width="3" height="8" rx="1.5"/><rect x="6" y="4" width="3" height="16" rx="1.5"/>
-          <rect x="12" y="0" width="3" height="24" rx="1.5"/><rect x="18" y="5.5" width="3" height="13" rx="1.5"/>
-          <rect x="24" y="9" width="3" height="6" rx="1.5"/>
-        </svg>
-        Murmur
-      </a>
-      <nav aria-label="Main">
-        <a href="/#plans">Pricing</a>
-        <a href="/privacy" aria-current="page">Privacy</a>
-        <a href="/terms">Terms</a>
-      </nav>
-    </div>
-  </header>
-
-  <main class="wrap narrow doc">
-    <h1>Privacy policy</h1>
-    <p class="updated">Last updated 2 December 2026</p>
-
-    <div class="summary">
-      <h2>The short version</h2>
-      <ul>
-        <li>Murmur turns your speech into text <strong>on your own computer</strong>. Your voice is never uploaded or saved.</li>
-        <li>What you dictate stays on your computer too.</li>
-        <li>Online, we only keep what we need to run your account: your email address and which plan you're on.</li>
-        <li>Stripe handles payments. We never see or store your card number.</li>
-        <li>We don't sell your data, show ads, or use tracking.</li>
-      </ul>
-    </div>
-
-    <h2>Who we are</h2>
-    <p>Murmur ("we", "us") provides the Murmur apps and this website. We decide how the personal data described here is used, which makes us the data controller under UK data protection law.
-      For anything about your data, email <a href="mailto:contact@murmurone.co.uk">contact@murmurone.co.uk</a>.</p>
-
-    <h2>What stays on your computer</h2>
-    <p>This data is stored in your Windows user profile. We never receive it.</p>
-    <table>
-      <thead><tr><th>What</th><th>Details</th></tr></thead>
-      <tbody>
-        <tr><td>Your voice</td><td>Recorded only while you hold the keybind or have hands-free mode on. It's kept in memory just long enough to turn into text, then discarded. It is never written to disk or sent anywhere.</td></tr>
-        <tr><td>Dictation history</td><td>The text of your recent dictations, with times and lengths, up to 1,000 entries. Turn it off in Settings &gt; Save history, or delete it with Clear history.</td></tr>
-        <tr><td>Settings and dictionary</td><td>Your keybind, microphone, language and the words you add to your dictionary.</td></tr>
-        <tr><td>Sign-in session</td><td>Kept so you stay signed in. It's encrypted with Windows' built-in data protection, so only your Windows account can read it. Signing out deletes it.</td></tr>
-        <tr><td>Error log</td><td>Technical messages that help diagnose problems. It's never sent anywhere automatically.</td></tr>
-        <tr><td>Clipboard</td><td>To type into other apps, Murmur briefly places your text on the clipboard, then restores what was there. It asks Windows not to keep that text in clipboard history.</td></tr>
-      </tbody>
-    </table>
-
-    <h2>What we hold online</h2>
-    <p>Accounts are stored with our database provider, Supabase, in London.</p>
-    <table>
-      <thead><tr><th>What</th><th>Why</th></tr></thead>
-      <tbody>
-        <tr><td>Email address, and a securely hashed password if you set one (we can't see your password)</td><td>To create your account and sign you in</td></tr>
-        <tr><td>If you sign in with Google: the name, email address, profile picture link and account ID that Google shares</td><td>To sign you in with Google</td></tr>
-        <tr><td>Sign-in records, such as time, IP address and device details</td><td>To keep accounts secure and stop abuse. Supabase keeps these logs for a short period.</td></tr>
-        <tr><td>Subscription details: Stripe customer and subscription IDs, status, monthly or yearly, renewal date, and whether it's set to cancel</td><td>To unlock Pro and show your plan in the app</td></tr>
-      </tbody>
-    </table>
-
-    <h2>Payments</h2>
-    <p>Pro subscriptions are paid through <a href="https://stripe.com/gb/privacy">Stripe</a>. Stripe collects your card details, billing name, email and address, and keeps the payment records.
-      Stripe is responsible for that data under its own privacy policy. We only receive what's listed above, never your card number.</p>
-
-    <h2>Other services Murmur talks to</h2>
-    <ul>
-      <li><strong>Google</strong>, only if you choose Continue with Google. Google's <a href="https://policies.google.com/privacy">privacy policy</a> applies to your Google account.</li>
-      <li><strong>Hugging Face</strong>, which hosts the voice models Murmur downloads once. Like any download, this shares your IP address with Hugging Face's servers. No account data is sent.</li>
-    </ul>
-
-    <h2>Our legal reasons</h2>
-    <ul>
-      <li><strong>Contract</strong>: running the account and subscription you asked for.</li>
-      <li><strong>Legitimate interests</strong>: keeping accounts secure and preventing abuse.</li>
-      <li><strong>Legal obligation</strong>: keeping payment records for tax and accounting.</li>
-    </ul>
-
-    <h2>How long we keep it</h2>
-    <ul>
-      <li>Account details: until you ask us to delete your account.</li>
-      <li>Subscription and payment records: as long as UK tax law requires, usually six years.</li>
-      <li>Data on your computer: until you delete it, sign out, or uninstall Murmur and remove its folder.</li>
-    </ul>
-
-    <h2>Transfers outside the UK</h2>
-    <p>Some of our providers, such as Stripe and Google, may process data outside the UK.
-      When they do, they use safeguards approved for UK data, such as the UK International Data Transfer Addendum.</p>
-
-    <h2>Your rights</h2>
-    <p>You can ask to see, correct, delete or export your data, and you can object to or restrict how we use it. Email <a href="mailto:contact@murmurone.co.uk">contact@murmurone.co.uk</a> from the address on your account and we'll reply within one month.
-      Account deletion isn't in the app yet, so for now we delete accounts by request.</p>
-    <p>If you're unhappy with how we handle your data, you can complain to the Information Commissioner's Office at <a href="https://ico.org.uk/make-a-complaint/">ico.org.uk</a>.</p>
-
-    <h2>Children</h2>
-    <p>Murmur isn't for children under 13, and we don't knowingly hold their data.</p>
-
-    <h2>This website</h2>
-    <p>This site uses no cookies, analytics or trackers. Our web host may keep standard server logs, such as IP addresses, for security.</p>
-
-    <h2>Changes</h2>
-    <p>If we change this policy, we'll update the date at the top. If a change affects how we use your data, we'll email account holders first.</p>
-  </main>
-
-  <footer>
-    <div class="wrap">
-      <span>© 2026 Murmur</span>
-      <nav aria-label="Legal">
-        <a href="/privacy">Privacy policy</a>
-        <a href="/terms">Terms of service</a>
-        <a href="mailto:contact@murmurone.co.uk">Contact</a>
-      </nav>
-    </div>
-  </footer>
+<header class="site-nav">
+  <a class="brand" href="/" aria-label="MurmurOne home"><span data-logo></span><span>Murmur<b>One</b></span></a>
+  <nav aria-label="Main"><a href="/app.html#/login" data-signed-out>Sign in</a><a class="btn primary sm" href="/app.html" data-signed-in hidden>Open MurmurOne</a></nav>
+</header>
+<main class="legal" id="main">
+<h1>Privacy policy</h1>
+<p class="muted">Last updated 5 December 2026. This policy covers the MurmurOne platform at murmurone.co.uk. Murmur, our separate dictation app, has <a href="/dictation/privacy.html">its own privacy policy</a>.</p>
+<h2>Who we are</h2>
+<p>MurmurOne ("we", "us") runs this website and platform and is the data controller for the personal data described here under UK data protection law (UK GDPR and the Data Protection Act 2018). Contact: <a href="mailto:contact@murmurone.co.uk">contact@murmurone.co.uk</a>.</p>
+<h2>What we collect</h2>
+<ul>
+<li><strong>Account:</strong> email address, a password hash (we never store your password), name and avatar you choose, and the sign-in provider (email or Google). If you turn on two-factor authentication we store your authenticator factor and hashes of your recovery codes.</li>
+<li><strong>Security records:</strong> sign-in times, IP address and browser/device description for each session, failed sign-in and 2FA attempts, and security changes. We use these to protect your account and show you your sessions.</li>
+<li><strong>Your workspace content:</strong> what you and your team create: tasks, projects, notes, calendar entries, documents and files, agents, operations and their logs, workflows, reports and comments.</li>
+<li><strong>Integrations:</strong> for Discord, your Discord username and ID and an access token (encrypted), and data about servers you connect (names, member counts, channels, roles, invites, moderation log entries and a sample of recent message timestamps and author IDs; not message text). API keys you add are stored encrypted.</li>
+<li><strong>Usage and billing:</strong> counts of AI requests, tokens and estimated costs, API calls and operations, for limits and your usage dashboard. If you subscribe, Stripe processes your payment; we receive your subscription status and invoices, never your full card details.</li>
+<li><strong>Support:</strong> tickets and messages you send us.</li>
+</ul>
+<h2>How we use it and our lawful bases</h2>
+<ul>
+<li>To provide the service you signed up for (contract).</li>
+<li>To keep accounts and the platform secure, prevent abuse and enforce plan limits (legitimate interests).</li>
+<li>To take payments and keep financial records (contract and legal obligation).</li>
+<li>To answer support requests (contract and legitimate interests).</li>
+</ul>
+<p>We do not sell your data, use it for advertising, or use it to train AI models.</p>
+<h2>AI processing</h2>
+<p>When you or your agents run an operation, chat with an agent or summarise a document, the relevant content is sent to Anthropic (the Claude API) to generate a response. Anthropic processes it under its commercial API terms, which do not allow training on it. If your workspace connects its own Anthropic key, requests go under your agreement with Anthropic.</p>
+<h2>Who we share data with</h2>
+<ul>
+<li><strong>Supabase</strong> (database, authentication, file storage, server functions), hosted in London, UK.</li>
+<li><strong>Anthropic</strong> (AI responses), in the United States.</li>
+<li><strong>Stripe</strong> (payments), if you subscribe.</li>
+<li><strong>Discord</strong>, when you connect it; we call Discord's API on your behalf.</li>
+<li><strong>Google</strong>, if you sign in with Google (we receive your name, email and picture).</li>
+<li><strong>GitHub Pages</strong> serves this website's static files.</li>
+<li>Members of workspaces you join see the content shared in those workspaces.</li>
+</ul>
+<p>Transfers outside the UK use the safeguards those providers offer, such as the UK International Data Transfer Addendum.</p>
+<h2>How long we keep it</h2>
+<p>Account and workspace content: until you delete it or your account. Operation logs: 180 days. Sign-in history: 12 months. Webhook delivery logs: 90 days. Read notifications: 90 days. Billing records: as long as tax law requires (usually 6 years).</p>
+<h2>Your rights</h2>
+<p>You can access, correct, export and delete your data. Export and deletion are available in Settings → Security. You can also object to or restrict some processing, and complain to the Information Commissioner's Office (ico.org.uk). Email us for anything you cannot do in the app.</p>
+<h2>Cookies and storage</h2>
+<p>We do not use advertising or analytics cookies. The app stores your sign-in session in your browser (local storage, or session storage if you untick "Remember me") and your theme preference.</p>
+<h2>Changes</h2>
+<p>We will post changes here and tell signed-in users about significant ones.</p>
+</main>
+<footer class="site"><div class="row between"><span>© 2026 MurmurOne</span><span class="row"><a href="/status.html">Status</a><a href="/privacy.html">Privacy</a><a href="/terms.html">Terms</a><a href="mailto:contact@murmurone.co.uk">Contact</a></span></div></footer>
 </body>
 </html>
