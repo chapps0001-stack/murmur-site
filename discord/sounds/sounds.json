@@ -1,0 +1,37 @@
+[
+  {
+    "file": "welcome.mp3",
+    "name": "MurmurOne welcome",
+    "emoji_name": "wave",
+    "volume": 0.8,
+    "seconds": 2.6
+  },
+  {
+    "file": "success.mp3",
+    "name": "Success",
+    "emoji_name": "white_check_mark",
+    "volume": 0.8,
+    "seconds": 1.5
+  },
+  {
+    "file": "workflow-complete.mp3",
+    "name": "Workflow complete",
+    "emoji_name": "checkered_flag",
+    "volume": 0.8,
+    "seconds": 2.2
+  },
+  {
+    "file": "notify.mp3",
+    "name": "Gentle notification",
+    "emoji_name": "bell",
+    "volume": 0.8,
+    "seconds": 1.3
+  },
+  {
+    "file": "celebrate.mp3",
+    "name": "Celebrate",
+    "emoji_name": "tada",
+    "volume": 0.8,
+    "seconds": 2
+  }
+]
