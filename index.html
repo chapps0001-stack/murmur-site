@@ -1,143 +1,49 @@
 <!doctype html>
 <html lang="en-GB">
 <head>
-  <meta charset="utf-8">
-  <link rel="icon" href="/favicon.ico" sizes="48x48">
-  <link rel="icon" href="/favicon-v3.svg" type="image/svg+xml">
-  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-  <link rel="manifest" href="/manifest.webmanifest">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>MurmurOne · Your entire digital world. One command centre.</title>
-  <meta name="description" content="MurmurOne brings your AI agents, Discord community, tasks and operations into one command centre. Give it an objective and your agents do the work, with your own Claude key.">
-  <meta property="og:title" content="MurmurOne">
-  <meta property="og:image" content="https://murmurone.co.uk/og.png">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta property="og:description" content="Your AI workforce, communities and operations in one command centre.">
-  <meta name="theme-color" content="#000000">
-  <script type="module" crossorigin src="/assets/config-DT6UjAQ3.js"></script>
-  <script type="module" crossorigin src="/assets/landing-DEJnlQH-.js"></script>
-  <link rel="stylesheet" crossorigin href="/assets/config-DsU5gQgT.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+<title>PITWALL // ONE · Fuel, strategy and setups for F1 25, Assetto Corsa, iRacing and karting</title>
+<meta name="description" content="Free race engineering tools: fuel and pit strategy calculator, setup vault, stint planner and lap delta converters for F1 25, Assetto Corsa, iRacing and real-world karting. By Harry Chappell Racing.">
+<meta name="theme-color" content="#0E0F11">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="css/app.css">
 </head>
 <body>
-<a class="skip" href="#main">Skip to content</a>
-<header class="site-nav">
-  <a class="brand" href="/" aria-label="MurmurOne home" data-wordmark>MurmurOne</a>
-  <nav aria-label="Main">
-    <a class="hide-sm" href="#product">Product</a>
-    <a class="hide-sm" href="#access">How access works</a>
-    <a class="hide-sm" href="#pricing">Membership</a>
-    <a class="hide-sm" href="#faq">FAQ</a>
-    <a href="/app.html#/login" data-signed-out>Sign in</a>
-    <a class="btn primary sm" href="/app.html#/signup" data-signed-out>Get started</a>
-    <a class="btn primary sm" href="/app.html" data-signed-in hidden>Open MurmurOne</a>
+<header class="bar" id="titlebar">
+  <div class="brand"><span class="mark">PITWALL</span><span class="slash">//</span><span class="mark">ONE</span><span class="tag">RACE ENGINEERING TOOLS</span></div>
+  <nav class="bar-actions" aria-label="Site">
+    <button class="btn ghost" id="pin" hidden title="Keep this window above your sim">[ PIN ON TOP ]</button>
+    <a class="btn ghost desktop-hide" id="download" target="_blank" rel="noopener">[ DOWNLOAD DESKTOP APP ]</a>
+    <a class="btn ghost" id="discord" target="_blank" rel="noopener">[ DISCORD ]</a>
+    <button class="btn accent" id="support">[ SUPPORT / DONATE ]</button>
+    <span class="win-controls" id="win-controls" hidden><button class="wc" data-win="min" aria-label="Minimise">&#x2013;</button><button class="wc" data-win="max" aria-label="Maximise">&#x25A1;</button><button class="wc close" data-win="close" aria-label="Close">&#x2715;</button></span>
   </nav>
 </header>
 
-<main id="main">
-  <section class="section hero">
-    <div class="eyebrow">From the makers of Murmur</div>
-    <h1>Your entire digital world. One command centre.</h1>
-    <p class="lead">Give MurmurOne an objective. Your AI agents plan the work, use the tools you allow, ask before anything sensitive and hand you a report with the evidence. Tasks, Discord, knowledge and reports sit alongside them in one quiet place.</p>
-    <div class="row">
-      <a class="btn primary lg" href="https://discord.gg/GXrKdeZ4Xb" target="_blank" rel="noopener">Join on Discord</a>
-      <a class="btn lg" href="/app.html#/signup">Create account</a>
-      <a class="btn lg" href="/app.html#/login">Sign in</a>
-    </div>
-    <p class="small muted" data-community hidden style="margin-top:14px"><span class="dot on" aria-hidden="true"></span> <span data-community-text></span></p>
+<div class="tabs games" role="tablist" aria-label="Game" id="games"></div>
+<div class="tabs tools" role="tablist" aria-label="Tool" id="tools"></div>
 
-    <div class="demo" aria-label="Illustration of the MurmurOne Command Centre">
-      <div class="demo-side">
-        <span class="brand" data-wordmark style="padding:2px 10px 14px;font-size:1rem">MurmurOne</span>
-        <span class="nav-link" aria-current="page">Command Centre</span>
-        <span class="nav-link">Operations</span>
-        <span class="nav-link">Agents</span>
-        <span class="nav-link">Discord</span>
-        <span class="nav-link">Reports</span>
-      </div>
-      <div class="demo-main">
-        <h2 style="font-size:1.6rem;margin-bottom:6px">Good afternoon</h2>
-        <p class="muted small" style="margin-bottom:22px">Illustration · your own workspace shows your real data</p>
-        <div class="stats" style="grid-template-columns:repeat(3,1fr)">
-          <div><div class="stat">2</div><div class="stat-label">operations running</div></div>
-          <div><div class="stat">4</div><div class="stat-label">agents enabled</div></div>
-          <div><div class="stat">1</div><div class="stat-label">approval waiting</div></div>
-        </div>
-        <div class="timeline">
-          <div class="ev success"><span class="small">Discord Analyst finished: server data retrieved</span></div>
-          <div class="ev"><span class="small">Discord Analyst passed results to Report Writer</span></div>
-          <div class="ev warn"><span class="small">Community Manager asks to post in #announcements: waiting for approval</span></div>
-        </div>
-      </div>
-    </div>
-  </section>
+<main id="main"></main>
 
-  <section class="section" id="product">
-    <h2 class="h-section">An operations team, a productivity suite and an AI workforce in one product.</h2>
-    <div class="feature-list">
-      <div><h3>Autonomous operations</h3><p>Describe what you want done. MurmurOne plans it, assigns agents, runs each step with real tools, retries what can be retried, verifies the result and writes a report.</p></div>
-      <div><h3>Agent Headquarters</h3><p>Agents with their own instructions, skills, tools, permissions, memory and model. Assign them tasks, schedule recurring work and watch what each one is doing.</p></div>
-      <div><h3>Approvals and audit</h3><p>Every tool has a permission level: read-only, automatic, needs approval or restricted. Banning, posting and sending data out always wait for a person.</p></div>
-      <div><h3>Discord intelligence</h3><p>Member growth, online counts, channel activity, invites, staff and moderation history from Discord's official API, plus an "Analyse My Server" report.</p></div>
-      <div><h3>Command Centre</h3><p>A customisable dashboard of what needs attention, what is running, your tasks, calendar, notes and reports. Ctrl K to search everything or start an operation.</p></div>
-      <div><h3>Workflows and knowledge</h3><p>Visual automations with triggers, conditions, loops and approvals. A knowledge base your agents can search and cite.</p></div>
-    </div>
-  </section>
-
-  <section class="section" id="access">
-    <div class="split">
-      <div>
-        <h2 class="h-section">How access works</h2>
-        <p class="muted">MurmurOne is a paid platform for members of the MurmurOne community, and it uses your own Claude account for AI.</p>
-      </div>
-      <ol class="list divided">
-        <li style="display:block"><strong>1. Join the Discord server.</strong><div class="small muted"><a href="https://discord.gg/GXrKdeZ4Xb" target="_blank" rel="noopener">discord.gg/GXrKdeZ4Xb</a>. Joining alone does not unlock MurmurOne.</div></li>
-        <li style="display:block"><strong>2. Get a membership.</strong><div class="small muted">On the Membership page after you sign up. Access ends if it lapses or is revoked.</div></li>
-        <li style="display:block"><strong>3. Connect Discord in MurmurOne.</strong><div class="small muted">MurmurOne checks your membership with Discord sign-in, then unlocks.</div></li>
-        <li style="display:block"><strong>4. Connect your Claude API key.</strong><div class="small muted">Your agents run on your own Anthropic account, billed by Anthropic. MurmurOne never charges for AI and never asks for your Claude password.</div></li>
-      </ol>
-    </div>
-  </section>
-
-  <section class="section" id="security">
-    <div class="split">
-      <div><h2 class="h-section">Built so agents can't go where people can't.</h2>
-        <p class="muted">Workspace isolation is enforced in the database. Agents act with the workspace's permissions, and every tool checks them each time it runs.</p></div>
-      <ul class="list divided">
-        <li>Google or email sign-in, with authenticator-app 2FA and recovery codes</li>
-        <li>Session and device management, sign out everywhere</li>
-        <li>Claude keys and Discord tokens encrypted at rest</li>
-        <li>Audit logs, rate limits, data export and account deletion</li>
-      </ul>
-    </div>
-  </section>
-
-  <section class="section" id="pricing">
-    <h2 class="h-section">Membership</h2>
-    <p class="muted" style="max-width:62ch">MurmurOne is a paid membership for members of the MurmurOne community. There is no free plan. Membership covers the platform; AI usage is billed to your own Claude account by Anthropic.</p>
-    <div class="row" style="margin-top:20px"><a class="btn primary lg" href="https://discord.gg/GXrKdeZ4Xb" target="_blank" rel="noopener">Join the Discord server</a><a class="btn lg" href="/app.html#/signup">Create your account</a></div>
-  </section>
-
-  <section class="section" id="faq" style="max-width:820px">
-    <h2 class="h-section">Questions</h2>
-    <details class="faq"><summary>What can the agents actually do?</summary><p class="muted">They use the tools in their settings: reading and creating tasks and documents, searching your knowledge base, reading public web pages, reading Discord analytics and, with approval, posting in Discord, kicking or banning, or sending webhooks. They never claim an action happened unless the tool result shows it.</p></details>
-    <details class="faq"><summary>Why do I need my own Claude API key?</summary><p class="muted">So you control and pay for your own AI usage directly with Anthropic. A Claude Pro or Max subscription covers claude.ai, not API access, so it can't be used here. Create an API key at console.anthropic.com.</p></details>
-    <details class="faq"><summary>Is there a free plan or trial?</summary><p class="muted">No. MurmurOne is a paid membership, arranged on the Membership page. You can create an account first; the app unlocks once your membership is verified.</p></details>
-    <details class="faq"><summary>Does joining the Discord server give me access?</summary><p class="muted">No. You need verified membership and a paid entitlement. Both are checked by MurmurOne's server, and membership is re-checked regularly.</p></details>
-    <details class="faq"><summary>How is this related to Murmur, the dictation app?</summary><p class="muted">Murmur is our separate speech-to-text app for Windows, with its own site at <a href="/dictation/">murmurone.co.uk/dictation</a>. The same account works for both.</p></details>
-    <details class="faq"><summary>Where is my data stored?</summary><p class="muted">In London (UK). See the <a href="/privacy.html">privacy policy</a>.</p></details>
-  </section>
-
-  <section class="section" id="contact">
-    <h2 class="h-section">Contact</h2>
-    <p class="muted">Questions or partnerships: <a href="mailto:contact@murmurone.co.uk">contact@murmurone.co.uk</a>. Signed-in users can open a ticket from Help.</p>
-  </section>
-</main>
-
-<footer class="site">
-  <div class="row between">
-    <span>© <span data-year>2026</span> MurmurOne</span>
-    <span class="row" style="gap:18px"><a href="/status.html">Status</a><a href="/privacy.html">Privacy</a><a href="/terms.html">Terms</a><a href="/dictation/">Murmur dictation</a><a href="mailto:contact@murmurone.co.uk">Contact</a></span>
-  </div>
+<footer class="foot">
+  <span>PITWALL // ONE · free, no accounts · your setups stay on this device</span>
+  <span class="foot-links" id="foot-links"></span>
 </footer>
+
+<dialog id="support-dialog" class="dialog">
+  <h2>SUPPORT PITWALL // ONE</h2>
+  <p>Every tool here is free and stays free. If it helped your race, you can chip in towards server and karting costs. Entirely optional.</p>
+  <p class="mono dim" id="support-state"></p>
+  <div class="row end"><button class="btn ghost" data-close>[ CLOSE ]</button><a class="btn accent" id="support-go" target="_blank" rel="noopener">[ OPEN SUPPORT PAGE ]</a></div>
+</dialog>
+
+<script src="js/config.js"></script>
+<script src="js/calc.js"></script>
+<script src="js/setups.js"></script>
+<script src="js/app.js"></script>
 </body>
 </html>
