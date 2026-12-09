@@ -68,6 +68,25 @@
     return { perLap, total: perLap * (Number(laps) || 1), pct: (perLap / x) * 100 };
   }
 
-  const api = { parseLapTime, formatLapTime, formatDuration, fuelPlan, stintPlan, lapDelta };
+  // Club100 ballast: racing weight is the driver in full race kit plus ballast. Classes per the 2027 brief:
+  // Super Lightweight 60 kg minimum; Lightweight 70 kg minimum with the driver at least 63 kg in kit.
+  const CLUB100_CLASSES = { super: { name: 'Super Lightweight', min: 60, driverMin: 0 }, light: { name: 'Lightweight', min: 70, driverMin: 63 } };
+  function club100Ballast(cls, driverKg) {
+    const c = CLUB100_CLASSES[cls], kg = Number(driverKg);
+    if (!c || !(kg > 0)) return null;
+    const ballast = Math.max(0, c.min - kg);
+    return { class: c.name, min: c.min, ballast, ballastRounded: Math.ceil(ballast * 2) / 2, total: kg + ballast, eligible: kg >= c.driverMin, driverMin: c.driverMin };
+  }
+
+  // Kart gearing: ratio = rear / front sprocket; top speed from max rpm and rear tyre diameter (mm).
+  function gearing(front, rear, rpm = 0, tyreMm = 0) {
+    const f = Number(front), r = Number(rear);
+    if (!(f > 0) || !(r > 0)) return null;
+    const ratio = r / f;
+    const kmh = rpm > 0 && tyreMm > 0 ? ((Number(rpm) / ratio) * Math.PI * (Number(tyreMm) / 1000) * 60) / 1000 : NaN;
+    return { ratio, kmh, mph: kmh / 1.609344 };
+  }
+
+  const api = { parseLapTime, formatLapTime, formatDuration, fuelPlan, stintPlan, lapDelta, club100Ballast, gearing, CLUB100_CLASSES };
   if (typeof module === 'object' && module.exports) module.exports = api; else root.PW = api;
 })(typeof window !== 'undefined' ? window : globalThis);
