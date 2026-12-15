@@ -1,0 +1,1 @@
+var e=document.querySelector(`[data-requested-path]`);e&&(e.textContent=decodeURIComponent(location.pathname).slice(0,48));

@@ -1,0 +1,1 @@
+import{t as e}from"./icons.h-UArUAN.js";function t(){return window.matchMedia(`(prefers-reduced-motion: reduce)`).matches}function n(e){e&&(e.classList.remove(`pg-shake`),e.offsetWidth,e.classList.add(`pg-shake`),e.addEventListener(`animationend`,()=>e.classList.remove(`pg-shake`),{once:!0}))}function r(t,n=18){return{__html:e(t,n)}}export{t as n,n as r,r as t};
