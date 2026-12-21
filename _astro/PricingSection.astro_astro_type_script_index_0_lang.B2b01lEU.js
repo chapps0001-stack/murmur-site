@@ -1,1 +1,0 @@
-import{t as e}from"./pricing.Btk1KqU0.js";import{i as t,r as n}from"./enquiry.CMKyN40N.js";import{n as r}from"./toasts.DVlacINh.js";document.addEventListener(`click`,i=>{let a=i.target?.closest(`[data-enquire-package]`),o=a&&e.find(e=>e.id===a.dataset.enquirePackage);o&&(t(n(o)),r(`${o.name} added to the contact form`))});
