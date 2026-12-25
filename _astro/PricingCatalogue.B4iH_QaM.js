@@ -1,0 +1,1 @@
+export{t as default}from"./PricingCatalogue.D8DZIffB.js";

@@ -1,1 +1,0 @@
-export{t as default}from"./PricingCatalogue.IzcQLon4.js";
